@@ -27,3 +27,12 @@ live link back to `../tokens.css`.
 | [Skeleton](./skeleton.md) | `skeleton` | 3 | Default, Block, Avatar |
 | [Spinner](./spinner.md) | `spinner` | 2 | Default, Large |
 | [Tooltip](./tooltip.md) | `tooltip` | 4 | Default, Bottom, Right, Left |
+| [Radio](./radio.md) | `radio` | 5 | Default, Hover, Focus, Disabled, Unchecked |
+| [Input](./text-input.md) | `text-input` | 9 | Default, Default · Grid, Field, Required, File, Inline, Button group, Disabled, Invalid |
+| [Textarea](./textarea.md) | `textarea` | 5 | Default, Field, With button, Disabled, Invalid |
+| [Checkbox](./checkbox.md) | `checkbox` | 6 | Default, Default · Checked, Description, Default · Disabled, Disabled, Invalid |
+| [Switch](./toggle.md) | `toggle` | 6 | Default, Default · Checked, Default · SM, Description, Disabled, Invalid |
+| [Select](./select.md) | `select` | 7 | Align item, Default, Open, Disabled, Invalid, Groups, Scrollable |
+| [Slider](./slider.md) | `slider` | 6 | Default, Default · Vertical, Default · Vertical 2, Range, Multiple, Disabled |
+| [Card](./card.md) | `card` | 3 | Default, Small, Image |
+| [Tabs](./tabs.md) | `tabs` | 5 | Default, Line, Vertical, Icons, Disabled |
