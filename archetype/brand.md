@@ -41,12 +41,12 @@ At every latitude: a matching template is still where you start, the layout past
 What this brand defines and where to get each part. Foundations are spelled out inline below; the rest are inventoried — fetch full detail from the Archetype MCP server by the handle shown. Everything here is generated from the brand data, so it stays current on its own.
 
 - **Logos** — none yet
-- **Colors** — none yet
-- **Typography** — 2 families · inline
+- **Colors** — 11 palettes · inline
+- **Typography** — 3 families · inline
 - **Spacing** — 10 steps · inline
 - **Radius** — 6 steps · inline
 - **Shadow** — 4 levels · inline
-- **Components** — 20 components, 111 examples · markup via `get_brand` domain `components`
+- **Components** — 29 components, 163 examples · markup via `get_brand` domain `components`
 - **Templates** — none yet
 - **Artifacts** — none yet
 - **Asset Library** — none yet
@@ -60,67 +60,214 @@ _No logos defined yet._
 
 ## Colors
 
-_No colors defined yet._
+### Primary (primary)
+- `primary-50`: `#deeae7`
+- `primary-100`: `#cedfdb`
+- `primary-200`: `#b7d0c9`
+- `primary-300`: `#95b9af`
+- `primary-400`: `#6fa094`
+- `primary-500`: `#2e6b5e`
+- `primary-600`: `#3d7165`
+- `primary-700`: `#2e5a50`
+- `primary-800`: `#1c443c`
+- `primary-900`: `#13342d`
+- `primary-950`: `#0b251f`
+
+### Secondary (secondary)
+- `secondary-50`: `#e3ede9`
+- `secondary-100`: `#d5e3de`
+- `secondary-200`: `#bfd2ca`
+- `secondary-300`: `#9fbab0`
+- `secondary-400`: `#7fa194`
+- `secondary-500`: `#c3eadb`
+- `secondary-600`: `#1b4135`
+- `secondary-700`: `#325549`
+- `secondary-800`: `#244237`
+- `secondary-900`: `#1b322a`
+- `secondary-950`: `#11241d`
+
+### Accent (accent)
+- `accent-50`: `#dad2b5`
+- `accent-100`: `#cfc5a3`
+- `accent-200`: `#c2b58a`
+- `accent-300`: `#b3a26b`
+- `accent-400`: `#a28c44`
+- `accent-500`: `#fde9a6`
+- `accent-600`: `#776730`
+- `accent-700`: `#615326`
+- `accent-800`: `#4b401c`
+- `accent-900`: `#393013`
+- `accent-950`: `#27210b`
+
+### Tertiary
+- `tertiary-50`: `#98fff1`
+- `tertiary-100`: `#81ffe3`
+- `tertiary-200`: `#50e3c2`
+- `tertiary-300`: `#49d1b3`
+- `tertiary-400`: `#2cb094`
+- `tertiary-500`: `#018f77`
+- `tertiary-600`: `#007560`
+- `tertiary-700`: `#005d4a`
+- `tertiary-800`: `#004535`
+- `tertiary-900`: `#003224`
+- `tertiary-950`: `#001f14`
+
+### Neutral (neutral)
+- `neutral-50`: `#fafafa`
+- `neutral-100`: `#f3f3f3`
+- `neutral-200`: `#e4e4e4`
+- `neutral-300`: `#d4d4d4`
+- `neutral-400`: `#a1a1a1`
+- `neutral-500`: `#717171`
+- `neutral-600`: `#525252`
+- `neutral-700`: `#404040`
+- `neutral-800`: `#262626`
+- `neutral-900`: `#171717`
+- `neutral-950`: `#0a0a0a`
+
+### Danger (danger)
+- `danger-50`: `#ffcebb`
+- `danger-100`: `#ffbda9`
+- `danger-200`: `#ffa590`
+- `danger-300`: `#ff836f`
+- `danger-400`: `#fa5c4a`
+- `danger-500`: `#d92d20`
+- `danger-600`: `#b9130a`
+- `danger-700`: `#990000`
+- `danger-800`: `#790000`
+- `danger-900`: `#5e0000`
+- `danger-950`: `#440000`
+
+### Success (success)
+- `success-50`: `#bcffce`
+- `success-100`: `#a8ffbe`
+- `success-200`: `#8feda7`
+- `success-300`: `#6ad187`
+- `success-400`: `#3eb265`
+- `success-500`: `#12a150`
+- `success-600`: `#007a30`
+- `success-700`: `#00611d`
+- `success-800`: `#004909`
+- `success-900`: `#003500`
+- `success-950`: `#002200`
+
+### Warning (warning)
+- `warning-50`: `#ffe69c`
+- `warning-100`: `#ffd787`
+- `warning-200`: `#ffc26a`
+- `warning-300`: `#f5a340`
+- `warning-400`: `#e08a00`
+- `warning-500`: `#b26500`
+- `warning-600`: `#954f00`
+- `warning-700`: `#793a00`
+- `warning-800`: `#5e2600`
+- `warning-900`: `#471400`
+- `warning-950`: `#310400`
+
+### Accent 2 (accent)
+- `accent-2-50`: `#ffeadd`
+- `accent-2-100`: `#ffdcce`
+- `accent-2-200`: `#ffcec0`
+- `accent-2-300`: `#d8ac9f`
+- `accent-2-400`: `#b68e82`
+- `accent-2-500`: `#947166`
+- `accent-2-600`: `#7a5a51`
+- `accent-2-700`: `#61453d`
+- `accent-2-800`: `#49312a`
+- `accent-2-900`: `#35201b`
+- `accent-2-950`: `#22110c`
+
+### Accent 3 (accent)
+- `accent-3-50`: `#eefcd2`
+- `accent-3-100`: `#ddecc0`
+- `accent-3-200`: `#cddbb2`
+- `accent-3-300`: `#b1bd98`
+- `accent-3-400`: `#929e7c`
+- `accent-3-500`: `#757f61`
+- `accent-3-600`: `#5f674d`
+- `accent-3-700`: `#495139`
+- `accent-3-800`: `#343b27`
+- `accent-3-900`: `#232918`
+- `accent-3-950`: `#14180a`
+
+### Accent 1 (accent)
+- `accent-1-50`: `#ffd6ab`
+- `accent-1-100`: `#ffc698`
+- `accent-1-200`: `#ffaf7e`
+- `accent-1-300`: `#ff8e5a`
+- `accent-1-400`: `#ef6a2e`
+- `accent-1-500`: `#c84e0f`
+- `accent-1-600`: `#a83900`
+- `accent-1-700`: `#8a2400`
+- `accent-1-800`: `#6c0d00`
+- `accent-1-900`: `#530000`
+- `accent-1-950`: `#3a0000`
 
 ### Semantic tokens
 
 _Pick colors by purpose: use these tokens, which alias the scales above._
 
-- `background`: `#fafafa`
-- `foreground`: `#060606`
-- `card`: `#ffffff`
-- `popover`: `#ffffff`
-- `popover-foreground`: `#060606`
-- `primary`: `#060606`
-- `primary-foreground`: `#fafafa`
-- `secondary`: `#f3f3f3`
-- `secondary-foreground`: `#424242`
-- `muted`: `#ebebeb`
-- `muted-foreground`: `#7a7a7a`
-- `accent`: `#f3f3f3`
-- `accent-foreground`: `#060606`
+- `background`: `#0d0d0d`
+- `foreground`: Neutral 100 (`#f3f3f3`)
+- `card`: Neutral 900 (`#171717`)
+- `popover`: Neutral 900 (`#171717`)
+- `popover-foreground`: Neutral 100 (`#f3f3f3`)
+- `primary`: Primary 500 (`#2e6b5e`)
+- `primary-foreground`: `#ffffff`
+- `secondary`: `#292f2d`
+- `secondary-foreground`: Neutral 100 (`#f3f3f3`)
+- `muted`: Neutral 800 (`#262626`)
+- `muted-foreground`: Neutral 400 (`#a1a1a1`)
+- `accent`: `#292f2d`
+- `accent-foreground`: Neutral 100 (`#f3f3f3`)
 - `destructive`: `#b94642`
-- `border`: `#dedede`
-- `input`: `#dedede`
-- `ring`: `#636363`
+- `border`: `#303030`
+- `input`: `#303030`
+- `ring`: Primary 500 (`#2e6b5e`)
 - `sidebar`: `#f5f5f5`
 - `sidebar-foreground`: `#424242`
 - `sidebar-accent`: `#0606060f`
 - `sidebar-accent-foreground`: `#060606`
 - `sidebar-border`: `#d7d7d7`
-- `sidebar-ring`: `#636363`
+- `sidebar-ring`: `#2e6b5e`
 
 ## Typography
 
-### ui-sans-serif
-- Heading: ui-sans-serif 600, 24px / 28.8px, 0px tracking
-- Ui: ui-sans-serif 500, 14px / 20px, 0px tracking
-- Body: ui-sans-serif 400, 13px / 21.45px, 0px tracking
-- Small: ui-sans-serif 400, 12px / 16px, 0px tracking
+### Archivo
+- Ui: Archivo 400, 12px / 17px, 0px tracking
 
 ### ui-monospace
-- Mono: ui-monospace 400, 14px / 20px, 0px tracking
+- Mono: ui-monospace 400, 12px / 17px, 0px tracking
+
+### Archivo
+- **display** — Display: Archivo 400, 63px / 68px, -1.38px tracking
+- **heading** — Heading: Archivo 400, 36px / 41px, -0.58px tracking
+- **subheading** — Subheading: Archivo 400, 27px / 33px, -0.23px tracking
+- **title** — Title: Archivo 400, 20px / 26px, 0px tracking
+- **body** — Body: Archivo 400, 15px / 23px, 0px tracking
+- **small** — Small: Archivo 400, 11px / 16px, 0px tracking
+- **caption** — Caption: Archivo 400, 11px / 15px, 0.11px tracking
 
 ## Spacing
 
 - 0-5: `2px`
 - 1: `4px`
 - base: `4px`
+- 2: `6px`
 - 1-5: `6px`
-- 2: `8px`
-- 2-5: `10px`
-- 3: `12px`
-- 4: `16px`
-- 6: `24px`
-- 8: `32px`
+- 2-5: `8px`
+- 3: `10px`
+- 4: `14px`
+- 6: `20px`
+- 8: `27px`
 
 ## Radius
 
-- sm: `6px`
-- md: `8px`
-- lg: `10px`
-- xl: `14px`
-- 2xl: `16px`
+- sm: `10px`
+- md: `12px`
+- lg: `16px`
+- xl: `22px`
+- 2xl: `24px`
 - full: `9999px`
 
 ## Shadow
@@ -132,7 +279,21 @@ _Pick colors by purpose: use these tokens, which alias the scales above._
 
 ## Icons
 
-_No icon system chosen yet._
+_Reference/import syntax and custom SVGs via MCP: `get_brand` domain `icons`, by set slug._
+
+### Lucide (`lucide`) — referenced
+- Default size: 24px
+- Stroke width: 2
+- Reference (Iconify): `lucide:<icon-name>`
+- Import: `import { ArrowRight } from "lucide-react"`
+- License: ISC — https://lucide.dev
+
+### Heroicons (`heroicons`) — referenced
+- Style: Outline
+- Default size: 24px
+- Reference (Iconify): `heroicons:<icon-name>`
+- Import: `import { HomeIcon } from "@heroicons/react/24/outline"`
+- License: MIT — https://heroicons.com
 
 ## Components
 
@@ -156,6 +317,15 @@ _No icon system chosen yet._
 - **Skeleton** (`skeleton`) — 3 examples: Default, Block, Avatar
 - **Spinner** (`spinner`) — 2 examples: Default, Large
 - **Tooltip** (`tooltip`) — 4 examples: Default, Bottom, Right, Left
+- **Radio** (`radio`) — 5 examples: Default, Hover, Focus, Disabled, Unchecked
+- **Input** (`text-input`) — 9 examples: Default, Default · Grid, Field, Required, File, Inline, +3 more
+- **Textarea** (`textarea`) — 5 examples: Default, Field, With button, Disabled, Invalid
+- **Checkbox** (`checkbox`) — 6 examples: Default, Default · Checked, Description, Default · Disabled, Disabled, Invalid
+- **Switch** (`toggle`) — 6 examples: Default, Default · Checked, Default · SM, Description, Disabled, Invalid
+- **Select** (`select`) — 7 examples: Align item, Default, Open, Disabled, Invalid, Groups, +1 more
+- **Slider** (`slider`) — 6 examples: Default, Default · Vertical, Default · Vertical 2, Range, Multiple, Disabled
+- **Card** (`card`) — 3 examples: Default, Small, Image
+- **Tabs** (`tabs`) — 5 examples: Default, Line, Vertical, Icons, Disabled
 
 _Each example is this brand's real HTML + CSS. Fetch via MCP: `get_brand` domain `components`, with the component key._
 
