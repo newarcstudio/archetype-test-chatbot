@@ -1,12 +1,12 @@
 # Github Test — brand rules
 
 The Github Test design system lives in `archetype/`. It is generated from
-Archetype (last export: 2026-10-29) and is the source of truth for
+Archetype (last export: 2026-12-07) and is the source of truth for
 anything visual or written in this repository.
 
 ## Always
 
-- **Use the tokens.** `archetype/tokens.css` defines 23 colours, 5 text styles, 10 spacing steps, 6 radii, 4 shadows
+- **Use the tokens.** `archetype/tokens.css` defines 133 colours, 9 text styles, 10 spacing steps, 6 radii, 4 shadows
   as CSS custom properties. Import it once, globally, and reference every value
   as `var(--color-…)`, `var(--radius-…)`, `var(--spacing-…)`, `var(--shadow-…)`,
   `var(--font-…)`. Tailwind 4 projects should import `tailwind.css` instead and
